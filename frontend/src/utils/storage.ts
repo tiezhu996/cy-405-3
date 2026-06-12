@@ -5,7 +5,8 @@ export const storageKeys = {
   positions: `${STORAGE_PREFIX}:positions`,
   interviews: `${STORAGE_PREFIX}:interviews`,
   reflections: `${STORAGE_PREFIX}:reflections`,
-  theme: `${STORAGE_PREFIX}:theme`
+  theme: `${STORAGE_PREFIX}:theme`,
+  offerIntent: `${STORAGE_PREFIX}:offer-intent`
 } as const;
 
 export type StorageKey = (typeof storageKeys)[keyof typeof storageKeys];

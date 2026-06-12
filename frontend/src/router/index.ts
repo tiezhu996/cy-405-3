@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router';
 import BoardPage from '@/pages/BoardPage.vue';
 import CompaniesPage from '@/pages/CompaniesPage.vue';
+import OfferComparePage from '@/pages/OfferComparePage.vue';
 import PositionDetailPage from '@/pages/PositionDetailPage.vue';
 import StatsPage from '@/pages/StatsPage.vue';
 import TimelinePage from '@/pages/TimelinePage.vue';
@@ -37,6 +38,11 @@ const router = createRouter({
       path: '/companies',
       name: 'companies',
       component: CompaniesPage
+    },
+    {
+      path: '/offer-compare',
+      name: 'offer-compare',
+      component: OfferComparePage
     }
   ]
 });

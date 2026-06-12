@@ -11,7 +11,8 @@ import {
   CloudUploadOutline,
   MoonOutline,
   SunnyOutline,
-  GridOutline
+  GridOutline,
+  TrophyOutline
 } from '@vicons/ionicons5';
 import { downloadBackup, loadBackupFile } from '@/api/storage';
 import { useCompanyStore } from '@/stores/company';
@@ -35,7 +36,8 @@ const navItems = [
   { path: '/board', label: '看板', icon: GridOutline },
   { path: '/timeline', label: '时间线', icon: CalendarOutline },
   { path: '/stats', label: '统计', icon: AnalyticsOutline },
-  { path: '/companies', label: '公司', icon: BusinessOutline }
+  { path: '/companies', label: '公司', icon: BusinessOutline },
+  { path: '/offer-compare', label: 'Offer对比', icon: TrophyOutline }
 ];
 
 function isActive(path: string): boolean {
